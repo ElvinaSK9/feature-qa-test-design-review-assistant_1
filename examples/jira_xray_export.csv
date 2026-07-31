@@ -1,0 +1,9 @@
+Issue key,Summary,Test Type,Priority,Precondition,Data,Action,Expected Result
+TC-101,Login with valid credentials,Functional,High,User has active account,"Email: qa.user@example.com","1. Open Login page
+2. Enter valid credentials
+3. Click Submit",User is redirected to account dashboard.
+TC-102,Login with invalid password,Negative,High,User has active account,"Password: wrong-password","1. Open Login page
+2. Enter valid email
+3. Enter invalid password
+4. Click Submit",Invalid credentials message is shown.
+

@@ -1,0 +1,33 @@
+{
+  "required_checks": [
+    {
+      "name": "Successful payment",
+      "keywords": ["successful payment", "paid", "payment success"],
+      "recommendation": "Add a successful payment flow with visible confirmation.",
+      "category": "Must Have",
+      "severity": "High"
+    },
+    {
+      "name": "Failed payment",
+      "keywords": ["failed payment", "declined", "payment failed"],
+      "recommendation": "Add failed payment check with clear error handling.",
+      "category": "Must Have",
+      "severity": "High"
+    },
+    {
+      "name": "Payment retry",
+      "keywords": ["retry", "try again", "repeat payment"],
+      "recommendation": "Add payment retry scenario after failed payment.",
+      "category": "Should Have",
+      "severity": "Medium"
+    },
+    {
+      "name": "3DS challenge",
+      "keywords": ["3ds", "challenge", "authentication"],
+      "recommendation": "Add 3DS authentication flow if the payment method supports it.",
+      "category": "Should Have",
+      "severity": "High"
+    }
+  ]
+}
+

@@ -1,0 +1,7 @@
+Key,Name,Test Type,Priority,Preconditions,Test Data,Test Steps,Expected Results
+TC-201,Open login page,Smoke,High,Application is available,Existing user,"1. Open application
+2. Navigate to Login page","Login page is displayed with email password and submit controls."
+TC-202,Submit empty required fields,Negative,High,User is on login page,Empty email and password,"1. Leave email empty
+2. Leave password empty
+3. Click Submit",Required field validation messages are shown.
+

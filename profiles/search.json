@@ -1,0 +1,26 @@
+{
+  "required_checks": [
+    {
+      "name": "Search returns matching results",
+      "keywords": ["matching results", "search result", "found"],
+      "recommendation": "Add a search case where matching results are displayed.",
+      "category": "Must Have",
+      "severity": "High"
+    },
+    {
+      "name": "No results state",
+      "keywords": ["no results", "empty state", "not found"],
+      "recommendation": "Add a no-results case with a clear empty state message.",
+      "category": "Must Have",
+      "severity": "Medium"
+    },
+    {
+      "name": "Reset filters",
+      "keywords": ["reset", "clear filters", "clear search"],
+      "recommendation": "Add a reset filters or clear search case.",
+      "category": "Should Have",
+      "severity": "Medium"
+    }
+  ]
+}
+

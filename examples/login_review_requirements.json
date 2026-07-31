@@ -1,0 +1,25 @@
+{
+  "required_checks": [
+    {
+      "name": "Locked user cannot login",
+      "keywords": ["locked", "blocked", "disabled"],
+      "recommendation": "Add a test case for a locked, blocked, or disabled user account.",
+      "category": "Must Have",
+      "severity": "High"
+    },
+    {
+      "name": "Remember me behavior",
+      "keywords": ["remember me", "remember", "session persists"],
+      "recommendation": "Add a test case for Remember me behavior if the login form supports it.",
+      "category": "Should Have",
+      "severity": "Medium"
+    },
+    {
+      "name": "SQL injection-like input",
+      "keywords": ["sql", "' or '1'='1", "injection"],
+      "recommendation": "Add a basic SQL injection-like input check for login fields.",
+      "category": "Should Have",
+      "severity": "High"
+    }
+  ]
+}

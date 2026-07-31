@@ -1,0 +1,26 @@
+{
+  "required_checks": [
+    {
+      "name": "Invalid password",
+      "keywords": ["invalid password", "wrong password", "incorrect password"],
+      "recommendation": "Add a test case for login attempt with a valid email and invalid password.",
+      "category": "Must Have",
+      "severity": "High"
+    },
+    {
+      "name": "Locked or disabled user",
+      "keywords": ["locked", "blocked", "disabled"],
+      "recommendation": "Add a test case for locked, blocked, or disabled user account.",
+      "category": "Must Have",
+      "severity": "High"
+    },
+    {
+      "name": "Logout session",
+      "keywords": ["logout", "session", "private page"],
+      "recommendation": "Add a test case that private pages are not visible after logout.",
+      "category": "Should Have",
+      "severity": "High"
+    }
+  ]
+}
+

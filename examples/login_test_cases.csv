@@ -1,0 +1,12 @@
+id,title,type,priority,preconditions,test_data,steps,expected_result
+TC-001,Open login page,Smoke,High,Application is available,Existing test user,"1. Open the application
+2. Navigate to Login page","Login page is opened. Email field password field and submit button are visible."
+TC-002,Login with valid credentials,Functional,High,User has an active account,"Email: qa.user@example.com
+Password: QaPassword123!","1. Open Login page
+2. Enter valid email
+3. Enter valid password
+4. Click Submit",User is redirected to the account dashboard.
+TC-003,Submit empty login form,Negative,High,User is on Login page,Empty email and password,"1. Leave email empty
+2. Leave password empty
+3. Click Submit","Required field validation messages are shown. User stays on Login page."
+
